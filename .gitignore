@@ -1,0 +1,15 @@
+# Local Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+!.env.example
+# Mage local runtime state; tracked historical files are preserved
+mage_data/
+*.db
+# Cloud credentials
+application_default_credentials.json
+service-account*.json
+credentials*.json
