@@ -22,3 +22,7 @@ Install Docker and Docker Compose. Configure your own GCP project, storage bucke
 
 Validate case-number uniqueness, date parsing, null close dates and ZIP codes. The original dataset is documented as containing 9,450 records; this count and live deployment have not been independently reproduced. Preserve the original course attribution and avoid committing cloud credentials.
 
+
+## Reproducibility checks
+
+[config/example.env](config/example.env) lists example cloud resource names; substitute them in the existing Mage configuration. Run `python -m unittest discover -s tests` from the repository root for an offline project-layout smoke test. The `.gitignore` excludes newly generated runtime artifacts and local credentials; historical tracked files are retained.
